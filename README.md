@@ -7,6 +7,7 @@ from one source tree**:
 |--------|--------|--------------------------|
 | **webOS 3.0.5 and webOS CE 3.1.0** (HP TouchPad) | **WPE WebKit 2.52**, cross-built for ARMv7 | NPAPI plugin → BrowserAdapter → BrowserServer (yap IPC) |
 | **LuneOS** | **Chromium 120** (the platform's own `webruntime`) | `browser_shell` native page views (`window.shell` / `PageView`) |
+| **Linux (ARM64)**
 
 On webOS it is a *separate* browser: it never touches Palm's system `/usr/bin/BrowserServer` or the
 stock WebKit, so the 2011 hardware gets a current-era JavaScript engine (ES2022, JIT) without
